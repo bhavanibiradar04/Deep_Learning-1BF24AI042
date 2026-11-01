@@ -1,4 +1,4 @@
-# Deep Learning Lab - 1BFAI042
+# Deep Learning Lab - 1BF24AI042
 
 Continuous Evaluation Program 1: Hugging Face Hub, NumPy convolution and max-pooling, and a basic CNN for CIFAR-10 classification.
 
